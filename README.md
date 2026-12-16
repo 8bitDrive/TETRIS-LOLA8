@@ -1,2 +1,4 @@
 # TETRIS-LOLA8
 Kopija TETRIS igre za jugoslovenski kompjuter LOLA8
+Igru je kompletno napisao Google AI, ja sam samo pribavio ROM fajl racunara LOLA8 i pisao komentare.
+Testirano je u MAME emulatoru, ucitava se u debug modu na adresu 6000h, i startje sa USR 24576.
