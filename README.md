@@ -1,5 +1,5 @@
 # TETRIS-LOLA8
-Kopija TETRIS igre za jugoslovenski kompjuter LOLA8. prve veryije ILR racunara LOLA8 sa "kockastom" industrijskom tastaturom
+Kopija TETRIS igre za jugoslovenski kompjuter LOLA8. Prve verzije ILR racunara LOLA8 sa "kockastom" industrijskom tastaturom
 
 Igru je kompletno napisao Google AI, ja sam samo pribavio ROM fajl racunara LOLA8 i pisao komentare.
 
