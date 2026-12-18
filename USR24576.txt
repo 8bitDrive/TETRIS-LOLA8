@@ -1,0 +1,1 @@
+Eprom verzija se stertuje sa USR 30720
